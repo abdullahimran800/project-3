@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cristiano Ronaldo Documentary</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">CR7</div>
+      <nav id="navMenu">
+        <a href="#hero">Home</a>
+        <a href="#life">Early Life</a>
+        <a href="#career">Career</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <video autoplay muted loop playsinline>
+        <source
+          src="Ronaldo Real Madrid Siuuu (Free Clip 4k) - Cx7.Aep. (1080p, h264).mp4"
+          type="video/mp4"
+        />
+      </video>
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <h1>Cristiano Ronaldo</h1>
+        <p>A Journey Beyond Football</p>
+        <a href="#life" class="btn">Discover More</a>
+      </div>
+    </section>
+
+    <!-- EARLY LIFE -->
+    <section id="life" class="section">
+      <h2>Early Life</h2>
+      <p>
+        Born on February 5, 1985, in Madeira, Portugal, Cristiano Ronaldo grew
+        up in a humble family. His relentless work ethic and natural talent took
+        him from the streets of Madeira to Sporting CP’s academy, where the
+        foundations of his legendary career were laid.
+      </p>
+    </section>
+
+    <!-- CAREER -->
+    <section id="career" class="section dark">
+      <h2>Career Journey</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Manchester United (2003–2009)</h3>
+          <p>
+            Rising star under Sir Alex Ferguson. Won 3 Premier Leagues and 1
+            Champions League.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Real Madrid (2009–2018)</h3>
+          <p>
+            Club’s all-time top scorer. 4 Champions Leagues, 4 Ballon d'Ors,
+            endless records.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Juventus (2018–2021)</h3>
+          <p>Conquered Serie A and proved his dominance across leagues.</p>
+        </div>
+        <div class="card">
+          <h3>Al Nassr (2023– )</h3>
+          <p>
+            Expanded global influence, inspiring the next generation of
+            footballers worldwide.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+      <h2>Records & Achievements</h2>
+      <ul class="achievements">
+        <li>5x Ballon d'Or Winner</li>
+        <li>All-time UEFA Champions League Top Scorer</li>
+        <li>European Champion (2016)</li>
+        <li>Scored in 5 FIFA World Cups</li>
+        <li>Over 850 Career Goals</li>
+      </ul>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section dark">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <div class="img-card">
+          <img
+            src="cr7-hd-raining-football-game-c2x169jaiv8dls4h.jpg"
+            alt="Ronaldo 2018"
+          />
+          <p>
+            Ronaldo during the 2018 World Cup, still proving his world-class
+            ability at 33 years old.
+          </p>
+        </div>
+        <div class="img-card">
+          <img
+            src="skynews-manchester-united-ronaldo_5496322.jpg"
+            alt="Ronaldo 2016"
+          />
+          <p>
+            Lifting the Euro 2016 trophy with Portugal – his first major
+            international honor.
+          </p>
+        </div>
+        <div class="img-card">
+          <img src="alnasser.jpg" alt="Ronaldo Madrid" />
+          <p>
+            At Real Madrid, where he became the club’s all-time leading
+            goalscorer.
+          </p>
+        </div>
+        <div class="img-card">
+          <img
+            src="240822-Cristiano-Ronaldo-ch-1324-5a0450.webp"
+            alt="Ronaldo Portugal"
+          />
+          <p>
+            Representing Portugal in the 2018 World Cup, scoring memorable
+            goals.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 Ronaldo Documentary | Built with ❤️</p>
+    </footer>
+
+    <!-- JS (Hamburger only) -->
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const navMenu = document.getElementById("navMenu");
+      hamburger.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+        hamburger.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
